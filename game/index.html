@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof Runner</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #171310; }
+  #game { position: fixed; inset: 0; margin: auto; width: min(100vw, 133.33vh); height: min(100vh, 75vw); display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="720" aria-label="Proof Runner: ink the outlined patch, then roll out before the stamp lands"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="./src/press-patterns.js" defer></script>
+<script src="./src/press-rules.js" defer></script>
+<script src="./src/controls.js" defer></script>
+<script src="./src/press-audio.js" defer></script>
+<script src="./src/canvas-art.js" defer></script>
+<script src="./src/arcade.js" defer></script>
+</body>
+</html>
